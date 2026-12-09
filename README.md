@@ -102,7 +102,8 @@
 - نبضة zoom عند كل إيقاع مع اهتزاز خفيف
 
 **الملفات:**
-- `BMW_M5_TikTok_music.mp4` — 🎵 بالاغنية
+- `BMW_M5_TikTok_funk.mp4` — 🎉 ستايل Brazilian Funk/Phonk (tamborzão + 808 slides، 130 BPM)
+- `BMW_M5_TikTok_music.mp4` — 🎵 ستايل phonk كلاسيكي (cowbell + 808، 120 BPM)
 - `BMW_M5_TikTok.mp4` — 🔇 بصامت (إلا بغيتي تزيد صوت من عند TikTok مباشرة)
 
 **لتحميل الفيديو:** اضغط على اسم الملف في اللائحة فوق، ثم **Download raw file**.
